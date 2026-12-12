@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DUO-MS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DUO-MS">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#141416">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+/* One fixed look: console black, red, white. Laid out on a 626-wide stage that is scaled to the screen. */
+@font-face{font-family:"PS2P";src:url(data:font/woff2;base64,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) format("woff2");font-display:block}
+html,body{margin:0;height:100%;background:#141416;color:#fff;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;font-family:-apple-system,system-ui,"Segoe UI",sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+[hidden]{display:none!important}
+button,label{font-family:inherit;cursor:pointer}
+#fit{position:fixed;top:env(safe-area-inset-top);right:0;bottom:env(safe-area-inset-bottom);left:0} /* full width: anything the host app floats at the sides sits on top */
+#stage{position:absolute;width:626px;transform-origin:0 0}
+.screen{width:626px;height:100%;box-sizing:border-box;padding:6px 6px 8px;display:flex;flex-direction:column;gap:8px}
+.bar{display:flex;align-items:center;justify-content:space-between;height:44px;flex:none;padding:0 4px}
+.brand{display:flex;align-items:center;gap:10px;margin:0;font:400 15px "PS2P",monospace;letter-spacing:1px;color:#fff}
+.brand i{width:10px;height:26px;background:#D8141C}
+.btn{height:44px;padding:0 16px;border:0;border-radius:6px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.btn.dark{background:#F1F1F1;color:#141416}.btn.grey{background:#3A3A3F;color:#fff}.btn.red{background:#D8141C;color:#fff}
+.btn:active{filter:brightness(.82)}.btn.armed{background:#D8141C;color:#fff}
+.btn:focus-visible,.go:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="fit"><div id="stage">
+
+<style>
+.panel{background:#232326;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:8px;flex:0 1 auto;min-height:0;overflow-y:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+.row{display:flex;align-items:stretch;gap:8px;flex:none}
+.go{flex:1;min-width:0;display:flex;align-items:center;gap:14px;padding:12px 14px;background:#323237;border:0;border-radius:8px;color:#fff;text-align:left}
+.go:active{background:#414147}
+.cart{width:58px;height:52px;flex:none;background:#0B0B0C;border-radius:4px;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:0 6px;box-sizing:border-box}
+.cart i{height:16px;background:#D8141C}.cart u{height:4px;background:#F1F1F1}
+.gt{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.gt b{font:400 12px "PS2P",monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.gt span{font-size:13px;color:#B4B4BA}
+.go em{font-style:normal;font-size:13px;font-weight:600;color:#FF6A60;flex:none}
+.rm{display:none;flex:none;width:92px}
+.editing .rm{display:inline-flex}.editing .go em{display:none}
+.empty{color:#DADADF;font-size:15px;line-height:1.45;padding:22px 10px;text-align:center}
+.help{font-size:14px;line-height:1.45;color:#B4B4BA;padding:0 8px;flex:none}
+.help.err{color:#FF6A60;font-weight:600}
+.strip{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;background:#232326;border-radius:8px;flex:none}
+.strip b{display:block;font-size:15px;font-weight:600}.strip span{display:block;font-size:13px;color:#B4B4BA;margin-top:4px}
+#file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+</style>
+<section class="screen" id="lib">
+  <div class="bar">
+    <h1 class="brand"><i aria-hidden="true"></i>GAMES</h1>
+    <div style="display:flex;gap:8px">
+      <button class="btn grey" id="edit" hidden>Edit</button>
+      <label class="btn red" for="file" id="add">Add game</label>
+      <input type="file" id="file" multiple aria-label="Add game files">
+    </div>
+  </div>
+  <div class="panel" id="list"><div class="empty">Loading…</div></div>
+  <div class="help" id="help">Add game picks a .sms file from the Files app. Games and saves stay on this iPhone and work offline.</div>
+  <div style="flex:1"></div>
+  <div class="help" id="build" style="font-size:12px;color:#77777E"></div>
+  <div class="strip">
+    <div><b>Bluetooth controller</b><span id="gpstat">Not connected. On-screen buttons are used.</span></div>
+    <button class="btn dark" id="snd" style="flex:none;width:108px">Sound: On</button>
+  </div>
+</section>
+
+<style>
+.bezel{background:#232326;border-radius:10px;padding:4px 4px 6px;display:flex;flex-direction:column;gap:6px;flex:none}
+#cv{display:block;width:606px;height:454px;border-radius:6px 6px 0 0;background:#000;image-rendering:pixelated;image-rendering:crisp-edges;image-rendering:pixelated}
+.info{display:flex;align-items:center;justify-content:space-between;gap:12px;height:20px;padding:0 8px}
+.info div{display:flex;align-items:center;gap:8px;min-width:0}
+.led{width:10px;height:10px;flex:none;border-radius:2px;background:#5a2320}.led.on{background:#FF3B30}
+#gname{font:400 10px "PS2P",monospace;color:#F1F1F1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stat{font-size:13px;color:#B4B4BA;white-space:nowrap;flex:none}
+#pad{--k:1;flex:1;min-height:0;background:#232326;border-radius:10px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;touch-action:none}
+#dpad{display:grid;grid-template-columns:repeat(3,calc(62px*var(--k)));grid-template-rows:repeat(3,calc(62px*var(--k)));background:#0B0B0C;border-radius:16px;overflow:hidden}
+#dpad div{display:flex;align-items:center;justify-content:center}
+.arm.on{background:#3A3A3F}
+.hub i{width:30px;height:30px;border-radius:15px;background:#232326}
+.mid{display:flex;flex-direction:column;gap:10px;align-items:center}
+.lbl{font:400 9px "PS2P",monospace;color:#FF6A60}
+.pills{display:flex;padding:12px 14px;background:#0B0B0C;border-radius:8px}
+.pill{width:58px;height:44px;display:flex;align-items:center}.pill i{width:58px;height:18px;border-radius:4px;background:#4A4A50}.pill.on i{background:#8A8A92}
+.ab{display:flex;gap:14px}.ab>div{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.well{padding:calc(8px*var(--k));background:#0B0B0C;border-radius:14px}.cap{width:calc(76px*var(--k));height:calc(76px*var(--k));border-radius:50%;background:#3A3A3F;box-shadow:inset 0 0 0 3px #55555C}.cap.on{background:#D8141C;box-shadow:inset 0 0 0 3px #D8141C}
+.ab b{font:400 14px "PS2P",monospace;color:#FF6A60;padding-right:6px}
+</style>
+<section class="screen" id="play" hidden>
+  <div class="bezel">
+    <canvas id="cv" width="256" height="192" role="img" aria-label="Game picture"></canvas>
+    <div class="info">
+      <div><i class="led" id="led" aria-hidden="true"></i><span id="gname"></span></div>
+      <span id="stat" role="status"></span>
+    </div>
+  </div>
+  <div id="pad" aria-label="Game controller">
+    <div id="dpad" aria-hidden="true">
+      <div></div><div class="arm" id="kU"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 5l8 12H4z" fill="#9A9AA2"/></svg></div><div></div>
+      <div class="arm" id="kL"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12l12-8v16z" fill="#9A9AA2"/></svg></div><div class="hub"><i></i></div><div class="arm" id="kR"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M19 12L7 4v16z" fill="#9A9AA2"/></svg></div>
+      <div></div><div class="arm" id="kD"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 19l8-12H4z" fill="#9A9AA2"/></svg></div><div></div>
+    </div>
+    <div class="mid" aria-hidden="true">
+      <div class="lbl">PAUSE</div>
+      <div class="pills"><div class="pill" id="kPa"><i></i></div></div>
+    </div>
+    <div class="ab" aria-hidden="true">
+      <div><div class="well" id="w1"><div class="cap" id="k1"></div></div><b>1</b></div>
+      <div><div class="well" id="w2"><div class="cap" id="k2"></div></div><b>2</b></div>
+    </div>
+  </div>
+  <div class="bar">
+    <div class="brand"><i aria-hidden="true"></i>DUO-MS</div>
+    <div style="display:flex;gap:8px">
+      <button class="btn dark" id="bGames">Games</button>
+      <button class="btn grey" id="bSave" style="width:66px">Save</button>
+      <button class="btn grey" id="bLoad" style="width:66px">Load</button>
+      <button class="btn grey" id="bReset" style="width:72px">Reset</button>
+    </div>
+  </div>
+</section>
+
+</div></div>
+
+<style>
+#rotate{position:fixed;inset:0;z-index:9;background:#141416;color:#DADADF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px}
+#rotate b{font:400 14px "PS2P",monospace;color:#FF6A60}#rotate span{font-size:15px}
+</style>
+<div id="probe" style="position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)"></div>
+<div id="rotate" hidden><b>TURN ME UPRIGHT</b><span>DUO-MS plays in portrait. The game is paused.</span></div>
+
+<script>
+/* DUO-MS core: a Sega Master System (Z80 CPU, picture chip, sound chip, cartridge mappers). Written for this app. */
+var SMS = (function () {
+'use strict';
+var FC = 1, FN = 2, FPV = 4, F3 = 8, FH = 16, F5 = 32, FZ = 64, FS = 128;
+var SZ = new Uint8Array(256), SZP = new Uint8Array(256), PAR = new Uint8Array(256), i, b, p;
+for (i = 0; i < 256; i++) {
+  p = 0; for (b = 0; b < 8; b++) p ^= (i >> b) & 1;
+  PAR[i] = p ? 0 : FPV; SZ[i] = (i & 0xA8) | (i ? 0 : FZ); SZP[i] = SZ[i] | PAR[i];
+}
+var CYC = new Uint8Array([
+  4, 10, 7, 6, 4, 4, 7, 4, 4, 11, 7, 6, 4, 4, 7, 4,
+  8, 10, 7, 6, 4, 4, 7, 4, 12, 11, 7, 6, 4, 4, 7, 4,
+  7, 10, 16, 6, 4, 4, 7, 4, 7, 11, 16, 6, 4, 4, 7, 4,
+  7, 10, 13, 6, 11, 11, 10, 4, 7, 11, 13, 6, 4, 4, 7, 4,
+  4, 4, 4, 4, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 7, 4,
+  4, 4, 4, 4, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 7, 4,
+  4, 4, 4, 4, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 7, 4,
+  7, 7, 7, 7, 7, 7, 4, 7, 4, 4, 4, 4, 4, 4, 7, 4,
+  4, 4, 4, 4, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 7, 4,
+  4, 4, 4, 4, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 7, 4,
+  4, 4, 4, 4, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 7, 4,
+  4, 4, 4, 4, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 7, 4,
+  5, 10, 10, 10, 10, 11, 7, 11, 5, 10, 10, 0, 10, 17, 7, 11,
+  5, 10, 10, 11, 10, 11, 7, 11, 5, 4, 10, 11, 10, 0, 7, 11,
+  5, 10, 10, 19, 10, 11, 7, 11, 5, 4, 10, 4, 10, 0, 7, 11,
+  5, 10, 10, 4, 10, 11, 7, 11, 5, 6, 10, 4, 10, 0, 7, 11]);
+var VOL = new Float32Array(16);
+for (i = 0; i < 15; i++) VOL[i] = Math.pow(10, -0.1 * i);
+var OLDPAL = new Uint32Array([0, 0x000000, 0x21C842, 0x5EDC78, 0x5455ED, 0x7D76FC, 0xD4524D, 0x42EBF5, 0xFC5554, 0xFF7978, 0xD4C154, 0xE6CE80, 0x21B03B, 0xC95BBA, 0xCCCCCC, 0xFFFFFF]
+  .map(function (c, n) { return n ? (0xff000000 | ((c & 0xff) << 16) | (c & 0xff00) | (c >> 16)) >>> 0 : 0; }));
+var LINE = 228;                       // CPU cycles per picture line
+var PSG_RATE = LINE * 262 * 60 / 16;  // sound chip ticks per second at 60 frames
+
+function SMS(opts) {
+  opts = opts || {};
+  var onAudio = opts.onAudio || null, sampleRate = opts.sampleRate || 48000;
+
+  /* ---------------- memory ---------------- */
+  var rom = new Uint8Array(0x4000), pages = 1, ram = new Uint8Array(0x2000), cartRam = new Uint8Array(0x8000);
+  var bank0 = 0, bank1 = 0, bank2 = 0, ramOn = false, ramBank = 0, mapper = 0, sramUsed = false, loaded = false;
+  var mreg = new Uint8Array(4);       // 0 = Sega mapper, 1 = Codemasters, 2 = Korean
+
+  function setBank(slot, v) {
+    var o = (v % pages) * 0x4000;
+    mreg[slot + 1] = v;
+    if (slot === 0) bank0 = o; else if (slot === 1) bank1 = o; else bank2 = o;
+  }
+  function rb(a) {
+    if (a < 0x4000) return (a < 0x400 && mapper !== 1) ? rom[a] : rom[bank0 + a];
+    if (a < 0x8000) return rom[bank1 + (a & 0x3fff)];
+    if (a < 0xC000) return ramOn ? cartRam[ramBank + (a & 0x3fff)] : rom[bank2 + (a & 0x3fff)];
+    return ram[a & 0x1fff];
+  }
+  function wb(a, v) {
+    if (a >= 0xC000) {
+      ram[a & 0x1fff] = v;
+      if (a >= 0xFFFC && mapper === 0) {
+        if (a === 0xFFFC) { mreg[0] = v; ramOn = !!(v & 8); ramBank = (v & 4) ? 0x4000 : 0; }
+        else setBank(a - 0xFFFD, v);
+      }
+      return;
+    }
+    if (a >= 0x8000 && ramOn) { cartRam[ramBank + (a & 0x3fff)] = v; sramUsed = true; return; }
+    if (mapper === 1) { if (a === 0x0000) setBank(0, v); else if (a === 0x4000) setBank(1, v); else if (a === 0x8000) setBank(2, v); }
+    else if (mapper === 2) { if (a === 0xA000) setBank(2, v); }
+  }
+  function rw(a) { return rb(a) | (rb((a + 1) & 0xffff) << 8); }
+  function ww(a, v) { wb(a, v & 0xff); wb((a + 1) & 0xffff, v >> 8); }
+
+  /* ---------------- picture chip ---------------- */
+  var vram = new Uint8Array(0x4000), cram = new Uint8Array(32), vreg = new Uint8Array(16), pal32 = new Uint32Array(32);
+  var vstatus = 0, vlatched = false, vlatch = 0, vaddr = 0, vcode = 0, vbuf = 0, lineCounter = 255, lineInt = false, vsLatch = 0;
+  var vline = 0, height = 192, isPal = false, lineStart = 0;
+  var tilePix = new Uint8Array(512 * 64), tileDirty = new Uint8Array(512), lineBuf = new Uint8Array(256), sprBuf = new Uint8Array(256);
+  var fb = new Uint32Array(256 * 240);
+  var irq = false;
+
+  function updIrq() { irq = !!(((vstatus & 0x80) && (vreg[1] & 0x20)) || (lineInt && (vreg[0] & 0x10))); }
+  function setCram(n, v) { cram[n] = v & 0x3f; pal32[n] = (0xff000000 | (((v >> 4) & 3) * 85 << 16) | (((v >> 2) & 3) * 85 << 8) | ((v & 3) * 85)) >>> 0; }
+  function vdpCtl(v) {
+    if (!vlatched) { vlatched = true; vlatch = v; vaddr = (vaddr & 0x3f00) | v; return; }
+    vlatched = false; vcode = v >> 6; vaddr = ((v & 0x3f) << 8) | vlatch;
+    if (vcode === 0) { vbuf = vram[vaddr]; vaddr = (vaddr + 1) & 0x3fff; }
+    else if (vcode === 2) { vreg[v & 0x0f] = vlatch; updIrq(); }
+  }
+  function vdpData(v) {
+    vlatched = false;
+    if (vcode === 3) setCram(vaddr & 0x1f, v);
+    else if (vram[vaddr] !== v) { vram[vaddr] = v; tileDirty[vaddr >> 5] = 1; }
+    vbuf = v; vaddr = (vaddr + 1) & 0x3fff;
+  }
+  function vdpRead() { vlatched = false; var v = vbuf; vbuf = vram[vaddr]; vaddr = (vaddr + 1) & 0x3fff; return v; }
+  function vdpStatus() { vlatched = false; var v = vstatus | 0x1f; vstatus = 0; lineInt = false; irq = false; return v; }
+  function vcount() {
+    var l = vline;
+    if (!isPal) return (height === 192 ? (l > 218 ? l - 6 : l) : (l > 234 ? l - 6 : l)) & 0xff;
+    if (height === 192) return (l > 242 ? l - 57 : l) & 0xff;
+    if (height === 224) return (l > 258 ? l - 57 : l) & 0xff;
+    return (l > 266 ? l - 56 : l) & 0xff;
+  }
+  function hcount() { var px = ((cyc - lineStart) * 3) >> 1; return ((px > 295 ? px - 85 : px) >> 1) & 0xff; }
+  function decodeTile(t) {
+    var a = t << 5, o = t << 6, row, bit, p0, p1, p2, p3;
+    for (row = 0; row < 8; row++) {
+      p0 = vram[a]; p1 = vram[a + 1]; p2 = vram[a + 2]; p3 = vram[a + 3]; a += 4;
+      for (bit = 7; bit >= 0; bit--) tilePix[o++] = ((p0 >> bit) & 1) | (((p1 >> bit) & 1) << 1) | (((p2 >> bit) & 1) << 2) | (((p3 >> bit) & 1) << 3);
+    }
+    tileDirty[t] = 0;
+  }
+  function renderLine(y) {
+    var out = y << 8, x, c, r0 = vreg[0], r1 = vreg[1];
+    if (!(r0 & 0x04)) { renderOld(y); return; }
+    if (!(r1 & 0x40)) { c = pal32[16 + (vreg[7] & 15)]; for (x = 0; x < 256; x++) fb[out + x] = c; return; }
+    // background
+    var hs = ((r0 & 0x40) && y < 16) ? 0 : vreg[8];
+    var nt = height === 192 ? (vreg[2] & 0x0E) << 10 : ((vreg[2] & 0x0C) << 10) | 0x0700;
+    var vmod = height === 192 ? 224 : 256, lock = r0 & 0x80;
+    var v, bx, na, ent = 0, tile = 0, ty = 0, tx, lastNa = -1, flags = 0, base = 0;
+    var vA = (y + vsLatch) % vmod, vB = y % vmod;
+    for (x = 0; x < 256; x++) {
+      v = (lock && x >= 192) ? vB : vA;
+      bx = (x - hs) & 0xff;
+      na = (nt + ((v >> 3) << 6) + ((bx >> 3) << 1)) & 0x3fff;
+      if (na !== lastNa) {
+        lastNa = na; ent = vram[na] | (vram[na + 1] << 8); tile = ent & 0x1ff;
+        if (tileDirty[tile]) decodeTile(tile);
+        ty = v & 7; if (ent & 0x400) ty = 7 - ty;
+        base = (tile << 6) + (ty << 3); flags = ((ent & 0x800) ? 16 : 0) | ((ent & 0x1000) ? 0x40 : 0);
+      }
+      tx = bx & 7; if (ent & 0x200) tx = 7 - tx;
+      c = tilePix[base + tx];
+      lineBuf[x] = c ? (c | flags) : (flags & 16);
+    }
+    // sprites
+    var sat = (vreg[5] & 0x7E) << 7, sh = (r1 & 2) ? 16 : 8, zoom = r1 & 1, hh = zoom ? sh << 1 : sh;
+    var n, sy, dy, sx, sn, row, po, px, xx, count = 0, used = false;
+    for (n = 0; n < 64; n++) {
+      sy = vram[sat + n];
+      if (height === 192 && sy === 0xD0) break;
+      sy += 1; if (sy > 240) sy -= 256;
+      dy = y - sy;
+      if (dy < 0 || dy >= hh) continue;
+      if (++count > 8) { vstatus |= 0x40; break; }
+      if (!used) { used = true; sprBuf.fill(0); }
+      sx = vram[sat + 0x80 + (n << 1)]; sn = vram[sat + 0x81 + (n << 1)];
+      if (r0 & 0x08) sx -= 8;
+      if (vreg[6] & 0x04) sn |= 0x100;
+      if (sh === 16) sn &= 0x1FE;
+      row = zoom ? dy >> 1 : dy;
+      tile = (sn + (row >> 3)) & 0x1ff;
+      if (tileDirty[tile]) decodeTile(tile);
+      po = (tile << 6) + ((row & 7) << 3);
+      for (px = 0; px < 8; px++) {
+        c = tilePix[po + px];
+        if (!c) continue;
+        xx = sx + (zoom ? px << 1 : px);
+        if (xx >= 0 && xx < 256) { if (sprBuf[xx]) vstatus |= 0x20; else { sprBuf[xx] = 1; if (!(lineBuf[xx] & 0x40)) lineBuf[xx] = 16 | c; } }
+        if (zoom) { xx++; if (xx >= 0 && xx < 256) { if (sprBuf[xx]) vstatus |= 0x20; else { sprBuf[xx] = 1; if (!(lineBuf[xx] & 0x40)) lineBuf[xx] = 16 | c; } } }
+      }
+    }
+    if (r0 & 0x20) { c = 16 | (vreg[7] & 15); for (x = 0; x < 8; x++) lineBuf[x] = c; }
+    for (x = 0; x < 256; x++) fb[out + x] = pal32[lineBuf[x] & 31];
+  }
+
+  // The older picture modes the chip inherited (Graphic I and II, as used by SG-1000 style games)
+  function renderOld(y) {
+    var out = y << 8, x, r0 = vreg[0], r1 = vreg[1], bd = OLDPAL[vreg[7] & 15] || OLDPAL[1];
+    if (!(r1 & 0x40) || (r1 & 0x18)) { for (x = 0; x < 256; x++) fb[out + x] = bd; return; }
+    var nt = ((vreg[2] & 15) << 10) + ((y >> 3) << 5), line = y & 7, col, ch, pat, clr, fg, bg, g2 = r0 & 2;
+    var pg = g2 ? (vreg[4] & 4) << 11 : (vreg[4] & 7) << 11, ct = g2 ? (vreg[3] & 0x80) << 6 : vreg[3] << 6;
+    var pm = ((vreg[4] & 3) << 8) | 0xff, cm = ((vreg[3] & 0x7f) << 3) | 7, third = (y >> 6) << 8;
+    for (col = 0; col < 32; col++) {
+      ch = vram[(nt + col) & 0x3fff];
+      if (g2) { pat = vram[(pg + (((ch + third) & pm) << 3) + line) & 0x3fff]; clr = vram[(ct + (((ch + third) & cm) << 3) + line) & 0x3fff]; }
+      else { pat = vram[(pg + (ch << 3) + line) & 0x3fff]; clr = vram[(ct + (ch >> 3)) & 0x3fff]; }
+      fg = OLDPAL[clr >> 4] || bd; bg = OLDPAL[clr & 15] || bd;
+      for (x = 0; x < 8; x++) fb[out++] = (pat & (0x80 >> x)) ? fg : bg;
+    }
+    out = y << 8;
+    var sat = (vreg[5] & 0x7f) << 7, spg = (vreg[6] & 7) << 11, big = r1 & 2, mag = r1 & 1, sz = big ? 16 : 8, hh = mag ? sz << 1 : sz;
+    var n, sy, dy, sx, name, c, row, bits, count = 0, used = false, w, xx, px;
+    for (n = 0; n < 32; n++) {
+      sy = vram[sat + (n << 2)];
+      if (sy === 0xD0) break;
+      sy += 1; if (sy > 224) sy -= 256;
+      dy = y - sy;
+      if (dy < 0 || dy >= hh) continue;
+      if (++count > 4) { vstatus |= 0x40; break; }
+      if (!used) { used = true; sprBuf.fill(0); }
+      sx = vram[sat + (n << 2) + 1]; name = vram[sat + (n << 2) + 2]; c = vram[sat + (n << 2) + 3];
+      if (c & 0x80) sx -= 32;
+      if (big) name &= 0xFC;
+      row = mag ? dy >> 1 : dy;
+      bits = vram[(spg + (name << 3) + row) & 0x3fff] << 8;
+      if (big) bits |= vram[(spg + (name << 3) + row + 16) & 0x3fff];
+      c = OLDPAL[c & 15];
+      for (px = 0; px < sz; px++) {
+        if (!(bits & (0x8000 >> px))) continue;
+        for (w = 0; w <= mag; w++) {
+          xx = sx + (mag ? (px << 1) + w : px);
+          if (xx < 0 || xx > 255) continue;
+          if (sprBuf[xx]) vstatus |= 0x20; else { sprBuf[xx] = 1; if (c) fb[out + xx] = c; }
+        }
+      }
+    }
+  }
+
+  /* ---------------- sound chip ---------------- */
+  var ptone = new Int32Array(3), pvol = new Uint8Array(4), pcnt = new Int32Array(4), pout = new Uint8Array(3);
+  var pnoise = 0, plfsr = 0x8000, pflip = 0, platch = 0, psgCyc = 0, sfrac = 0, acc = 0, accN = 0, dcX = 0, dcY = 0;
+  function psgRun(to) {
+    var ch, s, f, x, y;
+    while (psgCyc + 16 <= to) {
+      psgCyc += 16;
+      for (ch = 0; ch < 3; ch++) if (--pcnt[ch] <= 0) { pcnt[ch] = ptone[ch]; if (ptone[ch] > 1) pout[ch] ^= 1; else pout[ch] = 1; }
+      if (--pcnt[3] <= 0) {
+        f = pnoise & 3; pcnt[3] = f === 3 ? (ptone[2] || 1) : (0x10 << f);
+        pflip ^= 1;
+        if (pflip) { f = (pnoise & 4) ? ((plfsr ^ (plfsr >> 3)) & 1) : (plfsr & 1); plfsr = (plfsr >> 1) | (f << 15); }
+      }
+      s = pout[0] * VOL[pvol[0]] + pout[1] * VOL[pvol[1]] + pout[2] * VOL[pvol[2]] + (plfsr & 1) * VOL[pvol[3]];
+      acc += s; accN++;
+      sfrac += sampleRate;
+      if (sfrac >= PSG_RATE) {
+        sfrac -= PSG_RATE;
+        x = acc / accN * 0.3; acc = 0; accN = 0;
+        y = x - dcX + 0.9965 * dcY; dcX = x; dcY = y;
+        if (onAudio) onAudio(y);
+      }
+    }
+  }
+  function psgWrite(v) {
+    psgRun(cyc);
+    var ch;
+    if (v & 0x80) {
+      platch = (v >> 4) & 7; ch = platch >> 1;
+      if (platch & 1) pvol[ch] = v & 15;
+      else if (ch < 3) ptone[ch] = (ptone[ch] & 0x3f0) | (v & 15);
+      else { pnoise = v & 7; plfsr = 0x8000; }
+    } else {
+      ch = platch >> 1;
+      if (platch & 1) pvol[ch] = v & 15;
+      else if (ch < 3) ptone[ch] = (ptone[ch] & 15) | ((v & 0x3f) << 4);
+      else { pnoise = v & 7; plfsr = 0x8000; }
+    }
+  }
+
+  /* ---------------- ports ---------------- */
+  var ioctl = 0xff, buttons = 0;
+  function inp(port) {
+    switch (port & 0xC1) {
+      case 0x40: return vcount();
+      case 0x41: return hcount();
+      case 0x80: return vdpRead();
+      case 0x81: return vdpStatus();
+      case 0xC0: return (~buttons & 0x3f) | 0xC0;
+      case 0xC1:
+        var v = 0xff;
+        if (!(ioctl & 0x02)) v = (v & 0xBF) | ((ioctl & 0x20) ? 0x40 : 0);
+        if (!(ioctl & 0x08)) v = (v & 0x7F) | ((ioctl & 0x80) ? 0x80 : 0);
+        return v;
+    }
+    return 0xff;
+  }
+  function outp(port, v) {
+    switch (port & 0xC1) {
+      case 0x01: ioctl = v; break;
+      case 0x40: case 0x41: psgWrite(v); break;
+      case 0x80: vdpData(v); break;
+      case 0x81: vdpCtl(v); break;
+    }
+  }
+
+  /* ---------------- Z80 ---------------- */
+  var A = 0, F = 0, B = 0, C = 0, D = 0, E = 0, H = 0, L = 0, A2 = 0, F2 = 0, B2 = 0, C2 = 0, D2 = 0, E2 = 0, H2 = 0, L2 = 0;
+  var IX = 0, IY = 0, SP = 0, PC = 0, I = 0, RR = 0, R7 = 0, iff1 = 0, iff2 = 0, im = 1, halted = false, eiDelay = false, nmi = false, cyc = 0;
+
+  function imm8() { var v = rb(PC); PC = (PC + 1) & 0xffff; return v; }
+  function imm16() { var v = rb(PC) | (rb((PC + 1) & 0xffff) << 8); PC = (PC + 2) & 0xffff; return v; }
+  function push(v) { SP = (SP - 1) & 0xffff; wb(SP, v >> 8); SP = (SP - 1) & 0xffff; wb(SP, v & 0xff); }
+  function pop() { var v = rb(SP) | (rb((SP + 1) & 0xffff) << 8); SP = (SP + 2) & 0xffff; return v; }
+  function getR(n) { switch (n) { case 0: return B; case 1: return C; case 2: return D; case 3: return E; case 4: return H; case 5: return L; case 7: return A; } return 0; }
+  function setR(n, v) { switch (n) { case 0: B = v; break; case 1: C = v; break; case 2: D = v; break; case 3: E = v; break; case 4: H = v; break; case 5: L = v; break; case 7: A = v; break; } }
+  function getRX(n, m) {
+    if (m && (n === 4 || n === 5)) { var x = m === 1 ? IX : IY; return n === 4 ? x >> 8 : x & 0xff; }
+    return getR(n);
+  }
+  function setRX(n, v, m) {
+    if (m && (n === 4 || n === 5)) {
+      if (m === 1) IX = n === 4 ? (IX & 0xff) | (v << 8) : (IX & 0xff00) | v;
+      else IY = n === 4 ? (IY & 0xff) | (v << 8) : (IY & 0xff00) | v;
+    } else setR(n, v);
+  }
+  function getHL(m) { return m === 0 ? (H << 8) | L : m === 1 ? IX : IY; }
+  function setHL(v, m) { if (m === 0) { H = v >> 8; L = v & 0xff; } else if (m === 1) IX = v; else IY = v; }
+  function getRP(n, m) { switch (n) { case 0: return (B << 8) | C; case 1: return (D << 8) | E; case 2: return getHL(m); } return SP; }
+  function setRP(n, v, m) { switch (n) { case 0: B = v >> 8; C = v & 0xff; break; case 1: D = v >> 8; E = v & 0xff; break; case 2: setHL(v, m); break; default: SP = v; } }
+  function ea(m) { // address of the (HL) operand; with an index prefix it is (IX+d) or (IY+d)
+    if (m === 0) return (H << 8) | L;
+    var d = imm8(); if (d & 0x80) d -= 256; cyc += 8;
+    return ((m === 1 ? IX : IY) + d) & 0xffff;
+  }
+  function cond(c) {
+    switch (c) { case 0: return !(F & FZ); case 1: return !!(F & FZ); case 2: return !(F & FC); case 3: return !!(F & FC); case 4: return !(F & FPV); case 5: return !!(F & FPV); case 6: return !(F & FS); }
+    return !!(F & FS);
+  }
+  function add8(v, c) { var r = A + v + c; F = SZ[r & 0xff] | (r >> 8) | ((A ^ v ^ r) & FH) | (((A ^ r) & (v ^ r) & 0x80) >> 5); A = r & 0xff; }
+  function sub8(v, c) { var r = A - v - c; F = SZ[r & 0xff] | ((r >> 8) & 1) | FN | ((A ^ v ^ r) & FH) | (((A ^ v) & (A ^ r) & 0x80) >> 5); A = r & 0xff; }
+  function alu(y, v) {
+    var r;
+    switch (y) {
+      case 0: add8(v, 0); break;
+      case 1: add8(v, F & 1); break;
+      case 2: sub8(v, 0); break;
+      case 3: sub8(v, F & 1); break;
+      case 4: A &= v; F = SZP[A] | FH; break;
+      case 5: A ^= v; F = SZP[A]; break;
+      case 6: A |= v; F = SZP[A]; break;
+      default: r = A - v; F = (SZ[r & 0xff] & 0xD7) | (v & 0x28) | ((r >> 8) & 1) | FN | ((A ^ v ^ r) & FH) | (((A ^ v) & (A ^ r) & 0x80) >> 5);
+    }
+  }
+  function inc8(v) { var r = (v + 1) & 0xff; F = (F & FC) | SZ[r] | (r === 0x80 ? FPV : 0) | ((r & 15) ? 0 : FH); return r; }
+  function dec8(v) { var r = (v - 1) & 0xff; F = (F & FC) | FN | SZ[r] | (v === 0x80 ? FPV : 0) | ((v & 15) ? 0 : FH); return r; }
+  function addHL(v, m) { var hl = getHL(m), r = hl + v; F = (F & (FS | FZ | FPV)) | (r >> 16) | (((hl ^ v ^ r) >> 8) & FH) | ((r >> 8) & 0x28); setHL(r & 0xffff, m); }
+  function jr() { var d = imm8(); if (d & 0x80) d -= 256; PC = (PC + d) & 0xffff; }
+
+  function execCB(m) {
+    var addr = 0, op, v, r, z, y, c;
+    if (m) { addr = imm8(); if (addr & 0x80) addr -= 256; addr = ((m === 1 ? IX : IY) + addr) & 0xffff; op = imm8(); z = op & 7; v = rb(addr); }
+    else { op = imm8(); RR++; z = op & 7; if (z === 6) { addr = (H << 8) | L; v = rb(addr); } else v = getR(z); }
+    y = (op >> 3) & 7;
+    switch (op >> 6) {
+      case 1:
+        r = v & (1 << y);
+        F = (F & FC) | FH | (r ? (r & FS) : (FZ | FPV)) | ((m || z === 6) ? ((addr >> 8) & 0x28) : (v & 0x28));
+        cyc += m ? 16 : (z === 6 ? 12 : 8);
+        return;
+      case 0:
+        switch (y) {
+          case 0: c = v >> 7; r = ((v << 1) | c) & 0xff; break;
+          case 1: c = v & 1; r = (v >> 1) | (c << 7); break;
+          case 2: c = v >> 7; r = ((v << 1) | (F & 1)) & 0xff; break;
+          case 3: c = v & 1; r = (v >> 1) | ((F & 1) << 7); break;
+          case 4: c = v >> 7; r = (v << 1) & 0xff; break;
+          case 5: c = v & 1; r = (v >> 1) | (v & 0x80); break;
+          case 6: c = v >> 7; r = ((v << 1) | 1) & 0xff; break;
+          default: c = v & 1; r = v >> 1;
+        }
+        F = SZP[r] | c; break;
+      case 2: r = v & ~(1 << y) & 0xff; break;
+      default: r = v | (1 << y);
+    }
+    if (m) { wb(addr, r); if (z !== 6) setR(z, r); cyc += 19; }
+    else if (z === 6) { wb(addr, r); cyc += 15; }
+    else { setR(z, r); cyc += 8; }
+  }
+
+  function block(op) {
+    var hl = (H << 8) | L, de, bc, v, r, n, k, hf, step = (op & 8) ? -1 : 1, rep = false;
+    switch (op & 3) {
+      case 0:
+        v = rb(hl); de = (D << 8) | E; wb(de, v); bc = (((B << 8) | C) - 1) & 0xffff;
+        de = (de + step) & 0xffff; D = de >> 8; E = de & 0xff; B = bc >> 8; C = bc & 0xff;
+        n = (v + A) & 0xff; F = (F & (FS | FZ | FC)) | (bc ? FPV : 0) | (n & F3) | ((n & 2) ? F5 : 0);
+        rep = bc !== 0; break;
+      case 1:
+        v = rb(hl); r = (A - v) & 0xff; hf = (A ^ v ^ r) & FH; bc = (((B << 8) | C) - 1) & 0xffff; B = bc >> 8; C = bc & 0xff;
+        n = (r - (hf ? 1 : 0)) & 0xff;
+        F = (F & FC) | FN | (SZ[r] & 0xD7) | hf | (bc ? FPV : 0) | (n & F3) | ((n & 2) ? F5 : 0);
+        rep = bc !== 0 && r !== 0; break;
+      case 2:
+        v = inp(C); wb(hl, v); B = (B - 1) & 0xff; k = v + ((C + step) & 0xff);
+        F = SZ[B] | ((v & 0x80) ? FN : 0) | (k > 0xff ? (FH | FC) : 0) | PAR[(k & 7) ^ B];
+        rep = B !== 0; break;
+      default:
+        v = rb(hl); B = (B - 1) & 0xff; outp(C, v); k = v + ((hl + step) & 0xff);
+        F = SZ[B] | ((v & 0x80) ? FN : 0) | (k > 0xff ? (FH | FC) : 0) | PAR[(k & 7) ^ B];
+        rep = B !== 0;
+    }
+    hl = (hl + step) & 0xffff; H = hl >> 8; L = hl & 0xff;
+    cyc += 16;
+    if ((op & 0x10) && rep) { PC = (PC - 2) & 0xffff; cyc += 5; }
+  }
+
+  function execED() {
+    var op = imm8(), v, r, hl, t, y = (op >> 3) & 7;
+    RR++;
+    if (op >= 0x40 && op < 0x80) {
+      switch (op & 7) {
+        case 0: v = inp(C); if (y !== 6) setR(y, v); F = (F & FC) | SZP[v]; cyc += 12; return;
+        case 1: outp(C, y === 6 ? 0 : getR(y)); cyc += 12; return;
+        case 2:
+          hl = (H << 8) | L; t = getRP(y >> 1, 0);
+          if (y & 1) { r = hl + t + (F & 1); F = ((r >> 16) & 1) | ((r >> 8) & 0xA8) | ((r & 0xffff) ? 0 : FZ) | (((hl ^ t ^ r) >> 8) & FH) | (((hl ^ r) & (t ^ r) & 0x8000) >> 13); }
+          else { r = hl - t - (F & 1); F = ((r >> 16) & 1) | FN | ((r >> 8) & 0xA8) | ((r & 0xffff) ? 0 : FZ) | (((hl ^ t ^ r) >> 8) & FH) | (((hl ^ t) & (hl ^ r) & 0x8000) >> 13); }
+          H = (r >> 8) & 0xff; L = r & 0xff; cyc += 15; return;
+        case 3:
+          if (y & 1) setRP(y >> 1, rw(imm16()), 0); else ww(imm16(), getRP(y >> 1, 0));
+          cyc += 20; return;
+        case 4: v = A; A = 0; sub8(v, 0); cyc += 8; return;
+        case 5: PC = pop(); iff1 = iff2; cyc += 14; return;
+        case 6: im = (y & 3) === 0 || (y & 3) === 1 ? 0 : (y & 3) - 1; cyc += 8; return;
+        default:
+          switch (y) {
+            case 0: I = A; cyc += 9; return;
+            case 1: RR = A; R7 = A & 0x80; cyc += 9; return;
+            case 2: A = I; F = (F & FC) | SZ[A] | (iff2 ? FPV : 0); cyc += 9; return;
+            case 3: A = (RR & 0x7f) | R7; F = (F & FC) | SZ[A] | (iff2 ? FPV : 0); cyc += 9; return;
+            case 4: hl = (H << 8) | L; v = rb(hl); wb(hl, ((A << 4) | (v >> 4)) & 0xff); A = (A & 0xf0) | (v & 15); F = (F & FC) | SZP[A]; cyc += 18; return;
+            case 5: hl = (H << 8) | L; v = rb(hl); wb(hl, ((v << 4) | (A & 15)) & 0xff); A = (A & 0xf0) | (v >> 4); F = (F & FC) | SZP[A]; cyc += 18; return;
+          }
+          cyc += 8; return;
+      }
+    }
+    if (op >= 0xA0 && op < 0xC0 && (op & 7) < 4) { block(op); return; }
+    cyc += 8;
+  }
+
+  function prefix(m) {
+    var op = rb(PC);
+    RR++; cyc += 4;
+    if (op === 0xDD || op === 0xFD || op === 0xED) return; // this prefix is wasted; the next one is handled on its own
+    PC = (PC + 1) & 0xffff;
+    exec(op, m);
+  }
+
+  function exec(op, m) {
+    var y = (op >> 3) & 7, z = op & 7, v, a, t;
+    cyc += CYC[op];
+    switch (op >> 6) {
+      case 1:
+        if (op === 0x76) { halted = true; return; }
+        if (z === 6) setR(y, rb(ea(m)));
+        else if (y === 6) { a = ea(m); wb(a, getR(z)); }
+        else setRX(y, getRX(z, m), m);
+        return;
+      case 2:
+        alu(y, z === 6 ? rb(ea(m)) : getRX(z, m));
+        return;
+    }
+    switch (op) {
+      case 0x00: return;
+      case 0x08: t = A; A = A2; A2 = t; t = F; F = F2; F2 = t; return;
+      case 0x10: B = (B - 1) & 0xff; if (B) { jr(); cyc += 5; } else PC = (PC + 1) & 0xffff; return;
+      case 0x18: jr(); return;
+      case 0x20: case 0x28: case 0x30: case 0x38: if (cond(y - 4)) { jr(); cyc += 5; } else PC = (PC + 1) & 0xffff; return;
+      case 0x01: case 0x11: case 0x21: case 0x31: setRP(op >> 4, imm16(), m); return;
+      case 0x09: case 0x19: case 0x29: case 0x39: addHL(getRP(op >> 4, m), m); return;
+      case 0x02: wb((B << 8) | C, A); return;
+      case 0x12: wb((D << 8) | E, A); return;
+      case 0x22: ww(imm16(), getHL(m)); return;
+      case 0x32: wb(imm16(), A); return;
+      case 0x0A: A = rb((B << 8) | C); return;
+      case 0x1A: A = rb((D << 8) | E); return;
+      case 0x2A: setHL(rw(imm16()), m); return;
+      case 0x3A: A = rb(imm16()); return;
+      case 0x03: case 0x13: case 0x23: case 0x33: setRP(op >> 4, (getRP(op >> 4, m) + 1) & 0xffff, m); return;
+      case 0x0B: case 0x1B: case 0x2B: case 0x3B: setRP(op >> 4, (getRP(op >> 4, m) - 1) & 0xffff, m); return;
+      case 0x04: case 0x0C: case 0x14: case 0x1C: case 0x24: case 0x2C: case 0x3C: setRX(y, inc8(getRX(y, m)), m); return;
+      case 0x34: a = ea(m); wb(a, inc8(rb(a))); return;
+      case 0x05: case 0x0D: case 0x15: case 0x1D: case 0x25: case 0x2D: case 0x3D: setRX(y, dec8(getRX(y, m)), m); return;
+      case 0x35: a = ea(m); wb(a, dec8(rb(a))); return;
+      case 0x06: case 0x0E: case 0x16: case 0x1E: case 0x26: case 0x2E: case 0x3E: setRX(y, imm8(), m); return;
+      case 0x36: a = ea(m); wb(a, imm8()); if (m) cyc -= 3; return;
+      case 0x07: A = ((A << 1) | (A >> 7)) & 0xff; F = (F & (FS | FZ | FPV)) | (A & 0x29); return;
+      case 0x0F: t = A & 1; A = (A >> 1) | (t << 7); F = (F & (FS | FZ | FPV)) | t | (A & 0x28); return;
+      case 0x17: t = A >> 7; A = ((A << 1) | (F & 1)) & 0xff; F = (F & (FS | FZ | FPV)) | t | (A & 0x28); return;
+      case 0x1F: t = A & 1; A = (A >> 1) | ((F & 1) << 7); F = (F & (FS | FZ | FPV)) | t | (A & 0x28); return;
+      case 0x27:
+        v = 0; t = F & FC; a = 0;
+        if ((F & FH) || (A & 15) > 9) v = 6;
+        if (t || A > 0x99) { v |= 0x60; t = 1; }
+        if (F & FN) { a = ((F & FH) && (A & 15) < 6) ? FH : 0; A = (A - v) & 0xff; }
+        else { a = (A & 15) > 9 ? FH : 0; A = (A + v) & 0xff; }
+        F = SZP[A] | t | (F & FN) | a; return;
+      case 0x2F: A ^= 0xff; F = (F & (FS | FZ | FPV | FC)) | FH | FN | (A & 0x28); return;
+      case 0x37: F = (F & (FS | FZ | FPV)) | FC | (A & 0x28); return;
+      case 0x3F: F = (F & (FS | FZ | FPV)) | ((F & FC) ? FH : FC) | (A & 0x28); return;
+
+      case 0xC0: case 0xC8: case 0xD0: case 0xD8: case 0xE0: case 0xE8: case 0xF0: case 0xF8: if (cond(y)) { PC = pop(); cyc += 6; } return;
+      case 0xC1: v = pop(); B = v >> 8; C = v & 0xff; return;
+      case 0xD1: v = pop(); D = v >> 8; E = v & 0xff; return;
+      case 0xE1: setHL(pop(), m); return;
+      case 0xF1: v = pop(); A = v >> 8; F = v & 0xff; return;
+      case 0xC9: PC = pop(); return;
+      case 0xD9: t = B; B = B2; B2 = t; t = C; C = C2; C2 = t; t = D; D = D2; D2 = t; t = E; E = E2; E2 = t; t = H; H = H2; H2 = t; t = L; L = L2; L2 = t; return;
+      case 0xE9: PC = getHL(m); return;
+      case 0xF9: SP = getHL(m); return;
+      case 0xC2: case 0xCA: case 0xD2: case 0xDA: case 0xE2: case 0xEA: case 0xF2: case 0xFA: v = imm16(); if (cond(y)) PC = v; return;
+      case 0xC3: PC = imm16(); return;
+      case 0xCB: execCB(m); return;
+      case 0xD3: outp(imm8(), A); return;
+      case 0xDB: A = inp(imm8()); return;
+      case 0xE3: v = rw(SP); ww(SP, getHL(m)); setHL(v, m); return;
+      case 0xEB: t = D; D = H; H = t; t = E; E = L; L = t; return;
+      case 0xF3: iff1 = iff2 = 0; return;
+      case 0xFB: iff1 = iff2 = 1; eiDelay = true; return;
+      case 0xC4: case 0xCC: case 0xD4: case 0xDC: case 0xE4: case 0xEC: case 0xF4: case 0xFC: v = imm16(); if (cond(y)) { push(PC); PC = v; cyc += 7; } return;
+      case 0xC5: push((B << 8) | C); return;
+      case 0xD5: push((D << 8) | E); return;
+      case 0xE5: push(getHL(m)); return;
+      case 0xF5: push((A << 8) | F); return;
+      case 0xCD: v = imm16(); push(PC); PC = v; return;
+      case 0xDD: prefix(1); return;
+      case 0xFD: prefix(2); return;
+      case 0xED: execED(); return;
+      case 0xC6: case 0xCE: case 0xD6: case 0xDE: case 0xE6: case 0xEE: case 0xF6: case 0xFE: alu(y, imm8()); return;
+      default: push(PC); PC = op & 0x38; // RST
+    }
+  }
+
+  function runTo(target) {
+    var op, n;
+    while (cyc < target) {
+      if (nmi) { nmi = false; halted = false; iff1 = 0; push(PC); PC = 0x66; cyc += 11; RR++; continue; }
+      if (irq && iff1 && !eiDelay) {
+        halted = false; iff1 = iff2 = 0; push(PC);
+        PC = im === 2 ? rw((I << 8) | 0xff) : 0x38;
+        cyc += 13; RR++; continue;
+      }
+      eiDelay = false;
+      if (halted) { n = (target - cyc + 3) >> 2; cyc += n << 2; RR += n; break; }
+      op = rb(PC); PC = (PC + 1) & 0xffff; RR++;
+      exec(op, 0);
+    }
+  }
+
+  /* ---------------- machine ---------------- */
+  function reset() {
+    var k;
+    A = F = 0xff; B = C = D = E = H = L = 0; A2 = F2 = B2 = C2 = D2 = E2 = H2 = L2 = 0;
+    IX = IY = 0xffff; SP = 0xDFF0; PC = 0; I = RR = R7 = 0; iff1 = iff2 = 0; im = 1; halted = false; eiDelay = false; nmi = false; cyc = 0;
+    ram.fill(0); ram[0] = 0xAB;
+    mreg[0] = 0; ramOn = false; ramBank = 0;
+    setBank(0, 0); setBank(1, 1); setBank(2, mapper === 1 ? 0 : 2);
+    vram.fill(0); tileDirty.fill(1); for (k = 0; k < 32; k++) setCram(k, 0);
+    vreg.fill(0); vreg[0] = 0x36; vreg[1] = 0x80; vreg[2] = 0xff; vreg[3] = 0xff; vreg[4] = 0xff; vreg[5] = 0xff; vreg[6] = 0xfb; vreg[10] = 0xff;
+    vstatus = 0; vlatched = false; vlatch = 0; vaddr = 0; vcode = 0; vbuf = 0; lineCounter = 255; lineInt = false; vsLatch = 0; vline = 0; height = 192; irq = false; lineStart = 0;
+    ptone.fill(0); pvol.fill(15); pcnt.fill(0); pout.fill(1); pnoise = 0; plfsr = 0x8000; pflip = 0; platch = 0; psgCyc = 0; sfrac = 0; acc = 0; accN = 0;
+    ioctl = 0xff; fb.fill(0xff000000);
+  }
+  function count(a, b, c) { var n = 0, k; for (k = 0; k + 2 < rom.length; k++) if (rom[k] === a && rom[k + 1] === b && rom[k + 2] === c) n++; return n; }
+
+  this.load = function (bytes) {
+    var u = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes), len, k;
+    if ((u.length & 0x3fff) === 512) u = u.subarray(512); // old copier header
+    if (u.length < 0x100) throw new Error('too small');
+    pages = Math.ceil(u.length / 0x4000);
+    rom = new Uint8Array(pages * 0x4000);
+    rom.set(u);
+    for (len = u.length; len < rom.length; len += k) { k = Math.min(u.length, rom.length - len); rom.set(u.subarray(0, k), len); }
+    mapper = 0;
+    if (rom.length >= 0x8000) {
+      var w1 = rom[0x7fe6] | (rom[0x7fe7] << 8), w2 = rom[0x7fe8] | (rom[0x7fe9] << 8);
+      if (w1 && ((w1 + w2) & 0xffff) === 0 && rom[0x7fe0] && rom[0x7fe0] <= pages) mapper = 1;
+    }
+    if (!mapper && pages > 3) { var cS = count(0x32, 0xFF, 0xFF), cK = count(0x32, 0x00, 0xA0); if (cK > cS + 1) mapper = 2; }
+    cartRam.fill(0); sramUsed = false; loaded = true;
+    reset();
+  };
+  this.reset = reset;
+  this.fb = fb;
+  this.frame = function () {
+    if (!loaded) return;
+    var lines = isPal ? 313 : 262, line, target = 0;
+    height = (vreg[0] & 0x06) === 0x06 ? ((vreg[1] & 0x10) ? 224 : ((vreg[1] & 0x08) && isPal) ? 240 : 192) : 192;
+    vsLatch = vreg[9];
+    for (line = 0; line < lines; line++) {
+      vline = line; lineStart = target; target += LINE;
+      runTo(target);
+      if (line < height) renderLine(line);
+      if (line <= height) { if (lineCounter === 0) { lineCounter = vreg[10]; lineInt = true; updIrq(); } else lineCounter--; }
+      else lineCounter = vreg[10];
+      if (line === height) { vstatus |= 0x80; updIrq(); }
+    }
+    psgRun(target);
+    cyc -= target; psgCyc -= target;
+  };
+  this.height = function () { return height; };
+  this.setButtons = function (m) { buttons = m & 0x3f; };   // 1 up, 2 down, 4 left, 8 right, 16 button 1, 32 button 2
+  this.pause = function () { nmi = true; };
+  this.setPal = function (on) { isPal = !!on; };
+  this.fps = function () { return isPal ? 49.7 : 59.92; };
+  this.mapper = function () { return mapper; };
+  this.sram = function () { return sramUsed ? cartRam.slice() : null; };
+  this.setSram = function (u) { if (u && u.length === cartRam.length) { cartRam.set(u); sramUsed = true; } };
+  this.save = function () {
+    return {
+      v: 1, size: rom.length,
+      cpu: [A, F, B, C, D, E, H, L, A2, F2, B2, C2, D2, E2, H2, L2, IX, IY, SP, PC, I, RR & 0xff, R7, iff1, iff2, im, halted ? 1 : 0, eiDelay ? 1 : 0, cyc],
+      ram: ram.slice(), vram: vram.slice(), cram: cram.slice(), vreg: vreg.slice(),
+      vdp: [vstatus, vlatched ? 1 : 0, vlatch, vaddr, vcode, vbuf, lineCounter, lineInt ? 1 : 0, vsLatch],
+      map: [mreg[0], mreg[1], mreg[2], mreg[3], ioctl],
+      psg: [ptone[0], ptone[1], ptone[2], pvol[0], pvol[1], pvol[2], pvol[3], pcnt[0], pcnt[1], pcnt[2], pcnt[3], pout[0], pout[1], pout[2], pnoise, plfsr, pflip, platch],
+      cart: sramUsed ? cartRam.slice() : null
+    };
+  };
+  this.restore = function (s) {
+    if (!s || s.v !== 1 || s.size !== rom.length || !s.cpu || s.ram.length !== 0x2000 || s.vram.length !== 0x4000) throw new Error('bad state');
+    var c = s.cpu, k, q = s.psg, d = s.vdp;
+    A = c[0]; F = c[1]; B = c[2]; C = c[3]; D = c[4]; E = c[5]; H = c[6]; L = c[7]; A2 = c[8]; F2 = c[9]; B2 = c[10]; C2 = c[11]; D2 = c[12]; E2 = c[13]; H2 = c[14]; L2 = c[15];
+    IX = c[16]; IY = c[17]; SP = c[18]; PC = c[19]; I = c[20]; RR = c[21]; R7 = c[22]; iff1 = c[23]; iff2 = c[24]; im = c[25]; halted = !!c[26]; eiDelay = !!c[27]; cyc = c[28] | 0; nmi = false;
+    ram.set(s.ram); vram.set(s.vram); vreg.set(s.vreg); tileDirty.fill(1);
+    for (k = 0; k < 32; k++) setCram(k, s.cram[k]);
+    vstatus = d[0]; vlatched = !!d[1]; vlatch = d[2]; vaddr = d[3]; vcode = d[4]; vbuf = d[5]; lineCounter = d[6]; lineInt = !!d[7]; vsLatch = d[8];
+    mreg[0] = s.map[0]; ramOn = !!(mreg[0] & 8); ramBank = (mreg[0] & 4) ? 0x4000 : 0;
+    setBank(0, s.map[1]); setBank(1, s.map[2]); setBank(2, s.map[3]); ioctl = s.map[4];
+    ptone[0] = q[0]; ptone[1] = q[1]; ptone[2] = q[2]; pvol[0] = q[3]; pvol[1] = q[4]; pvol[2] = q[5]; pvol[3] = q[6];
+    pcnt[0] = q[7]; pcnt[1] = q[8]; pcnt[2] = q[9]; pcnt[3] = q[10]; pout[0] = q[11]; pout[1] = q[12]; pout[2] = q[13]; pnoise = q[14]; plfsr = q[15]; pflip = q[16]; platch = q[17];
+    if (s.cart) { cartRam.set(s.cart); sramUsed = true; }
+    psgCyc = cyc; updIrq();
+  };
+}
+return SMS;
+})();
+</script>
+<script>
+(function () {
+'use strict';
+var BUILD = 1;
+var $ = function (id) { return document.getElementById(id); };
+var UP = 1, DOWN = 2, LEFT = 4, RIGHT = 8, B1 = 16, B2 = 32, PAUSE = 64; // the first six bits go straight to the console
+
+/* ---------- storage: IndexedDB, with an in-memory fallback where the browser refuses it ---------- */
+var store = (function () {
+  var db = null, mem = { games: new Map(), roms: new Map(), states: new Map() }, useMem = false;
+  function req(name, mode, op) {
+    return new Promise(function (res, rej) {
+      try {
+        var t = db.transaction(name, mode), r = op(t.objectStore(name));
+        t.oncomplete = function () { res(r ? r.result : undefined); };
+        t.onerror = t.onabort = function () { rej(t.error || new Error('storage')); };
+      } catch (e) { rej(e); }
+    });
+  }
+  return {
+    open: function () {
+      return new Promise(function (res) {
+        var done = function (m) { useMem = m; res(); };
+        try {
+          var rq = indexedDB.open('duoms', 1);
+          rq.onupgradeneeded = function () {
+            var d = rq.result;
+            d.createObjectStore('games', { keyPath: 'id' }); d.createObjectStore('roms'); d.createObjectStore('states');
+          };
+          rq.onsuccess = function () { db = rq.result; done(false); };
+          rq.onerror = rq.onblocked = function () { done(true); };
+        } catch (e) { done(true); }
+      });
+    },
+    kept: function () { return !useMem; },
+    games: function () { return useMem ? Promise.resolve(Array.from(mem.games.values())) : req('games', 'readonly', function (s) { return s.getAll(); }); },
+    putGame: function (g) { return useMem ? Promise.resolve(void mem.games.set(g.id, g)) : req('games', 'readwrite', function (s) { return s.put(g); }); },
+    putRom: function (id, bytes) { return useMem ? Promise.resolve(void mem.roms.set(id, bytes)) : req('roms', 'readwrite', function (s) { return s.put(bytes, id); }); },
+    rom: function (id) { return useMem ? Promise.resolve(mem.roms.get(id)) : req('roms', 'readonly', function (s) { return s.get(id); }); },
+    putState: function (key, val) { return useMem ? Promise.resolve(void mem.states.set(key, val)) : req('states', 'readwrite', function (s) { return s.put(val, key); }); },
+    state: function (key) { return useMem ? Promise.resolve(mem.states.get(key)) : req('states', 'readonly', function (s) { return s.get(key); }); },
+    remove: function (id) {
+      if (useMem) { mem.games.delete(id); mem.roms.delete(id); mem.states.delete(id + ':save'); mem.states.delete(id + ':resume'); mem.states.delete(id + ':cart'); return Promise.resolve(); }
+      return Promise.all([
+        req('games', 'readwrite', function (s) { return s.delete(id); }),
+        req('roms', 'readwrite', function (s) { return s.delete(id); }),
+        req('states', 'readwrite', function (s) { s.delete(id + ':save'); s.delete(id + ':cart'); return s.delete(id + ':resume'); })
+      ]);
+    }
+  };
+})();
+function pref(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { } return null; }
+
+/* ---------- layout: scale the 626-wide stage to the screen ---------- */
+var stage = $('stage'), fitEl = $('fit'), zones = null, rotated = false;
+function fit() {
+  // On the unfolded screen iOS reserves more room at the top than its clock and island need: move up into the spare part
+  var topIn = 0; try { topIn = parseFloat(getComputedStyle($('probe')).paddingTop) || 0; } catch (e) { }
+  fitEl.style.top = (topIn >= 60 ? topIn - 13 : topIn) + 'px';
+  var w = fitEl.clientWidth, h = fitEl.clientHeight;
+  if (!w || !h) return;
+  var s = Math.min(w / 626, h / 766);
+  stage.style.height = (h / s) + 'px';
+  stage.style.transform = 'scale(' + s + ')';
+  stage.style.left = ((w - 626 * s) / 2) + 'px';
+  var coarse = false; try { coarse = matchMedia('(pointer:coarse)').matches; } catch (e) { }
+  var rot = coarse && window.innerWidth > window.innerHeight;
+  try { var cs = getComputedStyle($('probe')), n = function (v) { return Math.round(parseFloat(v) || 0); };
+    $('build').textContent = 'Build ' + BUILD + ' · sound ' + (actx ? actx.state : 'not started') + ' · screen ' + window.innerWidth + '×' + window.innerHeight + ' · edges ' + n(cs.paddingTop) + '/' + n(cs.paddingRight) + '/' + n(cs.paddingBottom) + '/' + n(cs.paddingLeft); } catch (e) { }
+  if (rot !== rotated) { rotated = rot; $('rotate').hidden = !rot; sync(); }
+  measure();
+}
+function measure() {
+  if ($('play').hidden) return;
+  var k = Math.max(0.85, Math.min(1.1, (pad.clientHeight - 16) / 186)); // controls grow a little when there is room
+  pad.style.setProperty('--k', k.toFixed(3));
+  var r = function (id) { return $(id).getBoundingClientRect(); };
+  zones = { d: r('dpad'), b: r('w1'), a: r('w2'), pa: r('kPa'), u: r('kPa').width / 58 };
+}
+window.addEventListener('resize', fit);
+window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
+
+/* ---------- sound: samples go into a ring, the output follows it at a slightly elastic speed ---------- */
+var actx = null, soundOn = pref('duoms.sound') !== 'off';
+var SIZE = 32768, MASK = SIZE - 1, ring = new Float32Array(SIZE), wr = 0, rd = 0, primed = false, lastS = 0, TARGET = 1800;
+function onSample(s) { if (!actx || !soundOn) return; ring[wr] = s; wr = (wr + 1) & MASK; }
+function resetAudio() { wr = 0; rd = 0; primed = false; }
+function ensureAudio() {
+  if (actx) { wake(); return; }
+  try {
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) { } // the Sound button decides, not the silent switch
+    var AC = window.AudioContext || window.webkitAudioContext;
+    actx = new AC({ latencyHint: 'interactive' });
+    var node = actx.createScriptProcessor(512, 0, 1), gain = actx.createGain();
+    gain.gain.value = 0.8;
+    node.onaudioprocess = function (e) {
+      var o = e.outputBuffer.getChannelData(0), n = o.length, i;
+      var fill = (wr - (rd | 0) + SIZE) & MASK;
+      if (!primed && fill >= TARGET && running && soundOn) primed = true;
+      if (fill > TARGET * 5) { rd = (wr - TARGET + SIZE) & MASK; fill = TARGET; }
+      if (!primed) { for (i = 0; i < n; i++) { lastS *= 0.99; o[i] = lastS; } return; }
+      var k = (fill - TARGET) / TARGET; if (k > 1) k = 1; if (k < -1) k = -1;
+      var step = 1 + 0.02 * k;
+      for (i = 0; i < n; i++) {
+        var ip = rd | 0;
+        if (((wr - ip + SIZE) & MASK) < 2) { primed = false; lastS *= 0.99; o[i] = lastS; continue; }
+        var f = rd - ip, a = ring[ip], b = ring[(ip + 1) & MASK];
+        lastS = o[i] = a + (b - a) * f;
+        rd += step; if (rd >= SIZE) rd -= SIZE;
+      }
+    };
+    node.connect(gain); gain.connect(actx.destination);
+    wake();
+  } catch (e) { actx = null; }
+}
+function wake() { if (actx && actx.state !== 'running') { try { var p = actx.resume(); if (p && p.catch) p.catch(function () { }); } catch (e) { } } }
+// iPhone only lets sound start from a finished tap, so try again on every one until it runs
+['touchend', 'click', 'keydown'].forEach(function (ev) { document.addEventListener(ev, wake, true); });
+
+/* ---------- the console ---------- */
+var sms = null, cur = null, running = false, crashed = false, raf = 0, lastT = 0, acc = 0, shownH = 192;
+var FRAME = 1000 / 59.92;
+var cv = $('cv'), g2 = cv.getContext('2d'), img = g2.createImageData(256, 240), px = new Uint32Array(img.data.buffer);
+function makeSms() { sms = new SMS({ onAudio: onSample, sampleRate: actx ? actx.sampleRate : 48000 }); applied = 0; }
+function draw() {
+  var h = sms.height();
+  if (h !== shownH) { shownH = h; cv.height = h; } // a few games switch to a taller picture
+  px.set(sms.fb.subarray(0, 256 * h));
+  g2.putImageData(img, 0, 0, 0, 0, 256, h);
+}
+function tick(t) {
+  if (!running) return;
+  raf = requestAnimationFrame(tick);
+  pollPad();
+  var dt = t - lastT; lastT = t;
+  if (dt > 15 && dt < 18.6) dt = FRAME;            // 60 Hz screen: one game frame per screen frame
+  else if (dt > 7.4 && dt < 9.3) dt = FRAME / 2;   // 120 Hz screen: one every second frame
+  else if (dt > 100 || dt < 0) dt = FRAME;
+  acc += dt;
+  var n = 0;
+  try { while (acc >= FRAME - 0.01 && n < 3) { sms.frame(); acc -= FRAME; n++; } }
+  catch (e) { crashed = true; sync(); flash('Game crashed. Tap Reset twice.', 1e9); return; }
+  if (acc > FRAME) acc = 0;
+  if (n) draw();
+}
+function sync() { // run only when a game is on screen, visible and upright
+  var want = !!sms && !crashed && !$('play').hidden && !rotated && document.visibilityState !== 'hidden';
+  if (want && !running) { running = true; lastT = performance.now(); acc = 0; raf = requestAnimationFrame(tick); }
+  else if (!want && running) { running = false; cancelAnimationFrame(raf); primed = false; }
+  $('led').className = 'led' + (running ? ' on' : '');
+}
+function saveResume() {
+  if (!sms || !cur || crashed) return;
+  try {
+    store.putState(cur.id + ':resume', sms.save()).catch(function () { });
+    var cart = sms.sram(); if (cart) store.putState(cur.id + ':cart', cart).catch(function () { }); // the cartridge's own battery memory
+    cur.resumeAt = Date.now(); store.putGame(cur).catch(function () { });
+  } catch (e) { }
+}
+function show(name) { $('lib').hidden = name !== 'lib'; $('play').hidden = name !== 'play'; fit(); sync(); }
+
+async function startGame(meta) {
+  ensureAudio(); // must happen inside the tap
+  try {
+    var bytes = await store.rom(meta.id);
+    if (!bytes) throw new Error('missing');
+    var rom = new Uint8Array(bytes);
+    makeSms(); sms.load(rom);
+    var cart = null; try { cart = await store.state(meta.id + ':cart'); } catch (e) { }
+    if (cart) sms.setSram(cart);
+    var rs = null; try { rs = await store.state(meta.id + ':resume'); } catch (e) { }
+    if (rs) { try { sms.restore(rs); } catch (e) { sms.reset(); } }
+    cur = meta; crashed = false; resetAudio();
+    meta.lastPlayed = Date.now(); store.putGame(meta).catch(function () { });
+    $('gname').textContent = meta.title; flash('', 0);
+    shownH = 192; cv.height = 192; g2.fillStyle = '#000'; g2.fillRect(0, 0, 256, 192);
+    show('play'); applyInput();
+  } catch (e) { sms = null; cur = null; say('That game could not be started. Try removing it and adding it again.', true); }
+}
+
+/* ---------- status line under the picture ---------- */
+var msg = '', msgUntil = 0;
+function ago(t) { var s = (Date.now() - t) / 1000; if (s < 45) return 'just now'; if (s < 3600) return Math.max(1, Math.round(s / 60)) + ' min ago'; if (s < 86400) return Math.round(s / 3600) + ' h ago'; return Math.round(s / 86400) + ' days ago'; }
+function stat() { $('stat').textContent = (msg && Date.now() < msgUntil) ? msg : (cur && cur.savedAt ? 'Saved ' + ago(cur.savedAt) : 'Not saved yet'); }
+function flash(m, ms) { msg = m; msgUntil = Date.now() + (ms === undefined ? 2500 : ms); stat(); if (m && ms !== 1e9) setTimeout(stat, (ms === undefined ? 2500 : ms) + 50); }
+setInterval(stat, 15000);
+
+/* ---------- top buttons ---------- */
+function twoTap(btn, fn) { // destructive buttons ask once: second tap within 2.5 s does it
+  var label = btn.textContent, t = 0;
+  function disarm() { clearTimeout(t); t = 0; btn.textContent = label; btn.classList.remove('armed'); }
+  btn.addEventListener('click', function () {
+    if (t) { disarm(); fn(); }
+    else { btn.textContent = 'Sure?'; btn.classList.add('armed'); t = setTimeout(disarm, 2500); }
+  });
+}
+$('bGames').addEventListener('click', function () { saveResume(); show('lib'); renderLib(); });
+$('bSave').addEventListener('click', async function () {
+  if (!sms || !cur || crashed) return;
+  try { await store.putState(cur.id + ':save', sms.save()); cur.savedAt = Date.now(); await store.putGame(cur); flash('Saved'); }
+  catch (e) { flash('Could not save. Storage is full?', 4000); }
+});
+twoTap($('bLoad'), async function () {
+  if (!sms || !cur) return;
+  var s = null; try { s = await store.state(cur.id + ':save'); } catch (e) { }
+  if (!s) { flash('Nothing saved yet'); return; }
+  try { sms.restore(s); crashed = false; resetAudio(); sync(); flash('Loaded'); }
+  catch (e) { sms.reset(); flash('That save no longer fits. Game restarted.', 4000); }
+});
+twoTap($('bReset'), function () { if (!sms) return; try { sms.reset(); } catch (e) { } crashed = false; resetAudio(); applied = 0; applyInput(); sync(); flash('Reset'); });
+
+/* ---------- input: touch, keyboard and a Bluetooth controller all feed one set of buttons ---------- */
+var mT = 0, mK = 0, mG = 0, applied = 0;
+var lamps = [['kU', UP], ['kD', DOWN], ['kL', LEFT], ['kR', RIGHT], ['k1', B1], ['k2', B2], ['kPa', PAUSE]];
+function applyInput() {
+  var m = mT | mK | mG;
+  if ((m & LEFT) && (m & RIGHT)) m &= ~(LEFT | RIGHT);
+  if ((m & UP) && (m & DOWN)) m &= ~(UP | DOWN);
+  var d = m ^ applied;
+  if (!d) return;
+  if (sms) { sms.setButtons(m & 63); if (d & m & PAUSE) sms.pause(); } // Pause is a button on the console itself: it acts once per press
+  applied = m;
+  for (var i = 0; i < lamps.length; i++) $(lamps[i][0]).classList.toggle('on', !!(m & lamps[i][1]));
+}
+function hit(x, y) {
+  var z = zones; if (!z) return 0;
+  var u = z.u, m = 0, d = z.d, R = d.width / 2, dx = x - (d.left + R), dy = y - (d.top + d.height / 2);
+  if (Math.abs(dx) < R * 1.4 && Math.abs(dy) < R * 1.5) { // D-pad: a generous square, read as a direction from its middle
+    var dist = Math.sqrt(dx * dx + dy * dy);
+    if (dist > R * 0.16) {
+      var nx = dx / dist, ny = dy / dist;
+      if (nx > 0.42) m |= RIGHT; else if (nx < -0.42) m |= LEFT;
+      if (ny > 0.42) m |= DOWN; else if (ny < -0.42) m |= UP;
+    }
+    return m;
+  }
+  if (x > z.b.left - 26 * u && x < z.a.right + 30 * u && y > z.b.top - 40 * u && y < z.b.bottom + 56 * u) { // 1 and 2, with a strip between them that presses both
+    if (x < z.b.right - 12 * u) return B1;
+    if (x > z.a.left + 12 * u) return B2;
+    return B1 | B2;
+  }
+  var p = z.pa, q = 12 * u;
+  if (x > p.left - q && x < p.right + q && y > p.top - q * 2 && y < p.bottom + q * 2) return PAUSE;
+  return 0;
+}
+var pad = $('pad'), ids = new Set(), mouse = false;
+function touches(e) { var m = 0; for (var i = 0; i < e.touches.length; i++) { var t = e.touches[i]; if (ids.has(t.identifier)) m |= hit(t.clientX, t.clientY); } mT = m; applyInput(); }
+pad.addEventListener('touchstart', function (e) { e.preventDefault(); ensureAudio(); for (var i = 0; i < e.changedTouches.length; i++) ids.add(e.changedTouches[i].identifier); touches(e); }, { passive: false });
+pad.addEventListener('touchmove', function (e) { e.preventDefault(); touches(e); }, { passive: false });
+function tEnd(e) { e.preventDefault(); for (var i = 0; i < e.changedTouches.length; i++) ids.delete(e.changedTouches[i].identifier); touches(e); }
+pad.addEventListener('touchend', tEnd, { passive: false });
+pad.addEventListener('touchcancel', tEnd, { passive: false });
+pad.addEventListener('mousedown', function (e) { mouse = true; ensureAudio(); mT = hit(e.clientX, e.clientY); applyInput(); e.preventDefault(); });
+window.addEventListener('mousemove', function (e) { if (mouse) { mT = hit(e.clientX, e.clientY); applyInput(); } });
+window.addEventListener('mouseup', function () { if (mouse) { mouse = false; mT = 0; applyInput(); } });
+
+var keys = { ArrowUp: UP, ArrowDown: DOWN, ArrowLeft: LEFT, ArrowRight: RIGHT, z: B1, Z: B1, x: B2, X: B2, Enter: PAUSE, p: PAUSE, P: PAUSE };
+function key(e, down) { var b = keys[e.key]; if (!b || $('play').hidden) return; e.preventDefault(); if (down) mK |= b; else mK &= ~b; applyInput(); }
+window.addEventListener('keydown', function (e) { key(e, true); });
+window.addEventListener('keyup', function (e) { key(e, false); });
+
+var gpName = null;
+function pollPad() {
+  var m = 0, found = null, list = [];
+  try { list = navigator.getGamepads ? navigator.getGamepads() : []; } catch (e) { }
+  for (var i = 0; i < list.length; i++) {
+    var g = list[i]; if (!g || !g.connected) continue;
+    found = g.id || 'Controller';
+    var P = function (n) { return g.buttons[n] && g.buttons[n].pressed; };
+    if (P(2) || P(3)) m |= B1;     // left and top face buttons
+    if (P(0) || P(1)) m |= B2;     // bottom and right face buttons
+    if (P(8) || P(9)) m |= PAUSE;
+    if (P(12) || g.axes[1] < -0.5) m |= UP; if (P(13) || g.axes[1] > 0.5) m |= DOWN;
+    if (P(14) || g.axes[0] < -0.5) m |= LEFT; if (P(15) || g.axes[0] > 0.5) m |= RIGHT;
+  }
+  if (found !== gpName) { gpName = found; $('gpstat').textContent = found ? 'Connected: ' + found.replace(/\s*\(.*\)\s*$/, '').slice(0, 40) : 'Not connected. On-screen buttons are used.'; }
+  if (m !== mG) { mG = m; applyInput(); }
+}
+setInterval(function () { if (!running) pollPad(); }, 1000);
+
+/* ---------- games list ---------- */
+var games = [], editing = false;
+function say(text, err) { var h = $('help'); h.textContent = text; h.className = 'help' + (err ? ' err' : ''); }
+function baseHelp() { say(store.kept() ? 'Add game picks a .sms file from the Files app. Games and saves stay on this iPhone and work offline.' : 'This browser window cannot store games. They stay only until you close it.', false); }
+function day(t) { var d = new Date(t), n = new Date(); var a = new Date(d.getFullYear(), d.getMonth(), d.getDate()), b = new Date(n.getFullYear(), n.getMonth(), n.getDate()); return Math.round((b - a) / 864e5); }
+function when(t) { var k = day(t); if (k <= 0) return 'today'; if (k === 1) return 'yesterday'; if (k < 14) return k + ' days ago'; return 'on ' + new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' }); }
+function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+async function renderLib() {
+  try { games = await store.games(); } catch (e) { games = []; }
+  games.sort(function (a, b) { return (b.lastPlayed || b.added) - (a.lastPlayed || a.added); });
+  var list = $('list'); list.textContent = '';
+  if (!games.length) { editing = false; list.appendChild(el('div', 'empty', 'No games yet. Tap Add game and pick a .sms file.')); }
+  $('edit').hidden = !games.length; $('edit').textContent = editing ? 'Done' : 'Edit';
+  $('lib').classList.toggle('editing', editing);
+  games.forEach(function (g) {
+    var row = el('div', 'row'), go = el('button', 'go'), cart = el('span', 'cart'), gt = el('span', 'gt');
+    cart.appendChild(el('i')); cart.appendChild(el('u')); cart.setAttribute('aria-hidden', 'true');
+    gt.appendChild(el('b', '', g.title));
+    gt.appendChild(el('span', '', g.lastPlayed ? 'Played ' + when(g.lastPlayed) + (g.savedAt ? ' · saved' : '') : 'Added ' + when(g.added) + ' · never played'));
+    go.appendChild(cart); go.appendChild(gt); go.appendChild(el('em', '', (g.resumeAt || g.savedAt) ? 'Continue' : 'Start'));
+    go.addEventListener('click', function () { if (!editing) startGame(g); });
+    var rm = el('button', 'btn grey rm', 'Remove');
+    twoTap(rm, function () { store.remove(g.id).catch(function () { }).then(renderLib); });
+    row.appendChild(go); row.appendChild(rm); list.appendChild(row);
+  });
+}
+$('edit').addEventListener('click', function () { editing = !editing; renderLib(); });
+function titleOf(name) { return (name.replace(/\.[^.]+$/, '').replace(/\s*[\(\[][^\)\]]*[\)\]]/g, '').replace(/[_]+/g, ' ').trim().toUpperCase() || 'GAME').slice(0, 60); }
+function check(name, u) { // say plainly why a picked file is not a Master System game
+  var ext = (/\.([^.]+)$/.exec(name) || ['', ''])[1].toLowerCase(), k, o, hdr = -1, tag = [0x54, 0x4D, 0x52, 0x20, 0x53, 0x45, 0x47, 0x41];
+  if (u[0] === 0x50 && u[1] === 0x4B) throw new Error('is a zip file. Tap it in the Files app to unzip it, then add the .sms file that comes out');
+  if (u[0] === 0x4E && u[1] === 0x45 && u[2] === 0x53 && u[3] === 0x1A) throw new Error('is an NES game. This app plays Master System games (.sms)');
+  var skip = (u.length & 0x3fff) === 512 ? 512 : 0, at = [0x7ff0, 0x3ff0, 0x1ff0];
+  for (k = 0; k < 3 && hdr < 0; k++) { o = at[k] + skip; if (o + 16 <= u.length) { hdr = o; for (var j = 0; j < 8; j++) if (u[o + j] !== tag[j]) { hdr = -1; break; } } }
+  if (ext === 'gg' || (hdr >= 0 && (u[hdr + 15] >> 4) >= 5)) throw new Error('is a Game Gear game. This app plays Master System games (.sms)');
+  if (ext !== 'sms' && ext !== 'sg' && hdr < 0) throw new Error('is not a Master System game file (.sms)');
+  if (u.length < 1024) throw new Error('is too small to be a game');
+}
+$('file').addEventListener('change', async function (e) {
+  var files = Array.from(e.target.files || []), bad = [], ok = 0;
+  for (var i = 0; i < files.length; i++) {
+    var f = files[i];
+    try {
+      if (f.size > 4 * 1024 * 1024) throw new Error('is too big to be a Master System game');
+      var buf = await f.arrayBuffer(), u = new Uint8Array(buf);
+      check(f.name, u);
+      try { new SMS().load(u); } catch (x) { throw new Error('could not be read as a Master System game'); }
+      var title = titleOf(f.name), old = games.filter(function (g) { return g.title === title && g.size === f.size; })[0];
+      var meta = old || { id: 'g' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7), title: title, size: f.size, added: Date.now() };
+      await store.putRom(meta.id, buf); await store.putGame(meta); ok++;
+    } catch (x) { bad.push('"' + f.name + '" ' + ((x && x.message) || 'could not be added')); }
+  }
+  e.target.value = '';
+  try { if (ok && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () { }); } catch (x) { }
+  await renderLib();
+  if (bad.length) say(bad.join('. ') + '.', true); else baseHelp();
+});
+$('snd').addEventListener('click', function () {
+  soundOn = !soundOn; pref('duoms.sound', soundOn ? 'on' : 'off'); primed = false;
+  if (soundOn) ensureAudio();
+  $('snd').textContent = soundOn ? 'Sound: On' : 'Sound: Off';
+});
+$('snd').textContent = soundOn ? 'Sound: On' : 'Sound: Off';
+
+/* ---------- life cycle ---------- */
+document.addEventListener('visibilitychange', function () {
+  if (document.visibilityState === 'hidden') { saveResume(); mT = mK = 0; ids.clear(); applyInput(); }
+  else if (actx && !$('play').hidden) ensureAudio();
+  sync();
+});
+window.addEventListener('pagehide', saveResume);
+document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
+document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+window.addEventListener('gamepadconnected', pollPad);
+window.addEventListener('gamepaddisconnected', pollPad);
+
+fit();
+store.open().then(function () { baseHelp(); return renderLib(); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+try {
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    var hadSW = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js').catch(function () { });
+    // when an update has been fetched, show it straight away unless a game is on
+    navigator.serviceWorker.addEventListener('controllerchange', function () { if (hadSW && !sms) location.reload(); });
+  }
+} catch (e) { }
+window.__duoms = { state: function () { return { running: running, crashed: crashed, game: cur && cur.title, applied: applied, kept: store.kept(), audio: actx ? actx.state : null, height: sms ? sms.height() : 0, ring: (wr - (rd | 0) + SIZE) & MASK }; } };
+})();
+</script>
+</body>
+</html>
